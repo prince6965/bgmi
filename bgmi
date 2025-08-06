@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BGMI Pro - Community for Battlegrounds Mobile India Players</title>
+    <style>
+        :root {
+            --primary: #FF5722;
+            --secondary: #3F51B5;
+            --dark: #212121;
+            --light: #f5f5f5;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: var(--dark);
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: var(--dark);
+            padding: 0.5rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: var(--primary);
+        }
+        
+        .hero {
+            background-image: url('bgmi-hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.6);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+        
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2rem;
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BGMI PRO</h1>
+        <p>Your ultimate resource for Battlegrounds Mobile India</p>
+    </header>
+    
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Guides</a>
+        <a href="#">Tournaments</a>
+        <a href="#">Leaderboards</a>
+        <a href="#">Squad Finder</a>
+        <a href="#">Streamers</a>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Dominate the Battlegrounds</h2>
+            <p>Join our community of 100,000+ BGMI players. Get the latest strategies, tournament updates, and connect with fellow players.</p>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+    </section>
+    
+    <section class="features">
+        <div class="feature-card">
+            <h3>Game Guides</h3>
+            <p>Master the game with our comprehensive guides covering weapons, maps, vehicles, and advanced tactics.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Tournaments</h3>
+            <p>Compete in daily and weekly tournaments with cash prizes. Find official and community-hosted events.</p>
+        </div>
+        
+        <div class="feature-card">
+            <h3>Squad Finder</h3>
+            <p>Connect with players of similar skill levels. Find your perfect squadmates for ranked matches.</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 BGMI Pro. Not affiliated with Krafton, Inc.</p>
+        <p>All game content and assets are trademarks of their respective owners.</p>
+    </footer>
